@@ -1,0 +1,36 @@
+{
+  "actorSpecification": 1,
+  "name": "n8n-templates-scraper",
+  "title": "n8n Workflow Templates & AI Agency Creators Scraper",
+  "description": "Extract n8n workflow templates, view counts, paid template links, node integrations, and verified AI automation agency creator profiles and websites.",
+  "version": "1.0",
+  "buildTag": "latest",
+  "dockerfile": "../Dockerfile",
+  "readme": "../README.md",
+  "input": "./input_schema.json",
+  "storages": {
+    "dataset": {
+      "actorSpecification": 1,
+      "title": "n8n Templates & Creators",
+      "views": {
+        "overview": {
+          "title": "Templates & Creators Overview",
+          "transformation": {
+            "fields": [
+              "workflow_id",
+              "name",
+              "total_views",
+              "is_paid_template",
+              "creator_name",
+              "creator_username",
+              "creator_verified",
+              "creator_websites",
+              "node_names",
+              "template_url"
+            ]
+          }
+        }
+      }
+    }
+  }
+}

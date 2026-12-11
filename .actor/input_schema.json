@@ -1,0 +1,42 @@
+{
+  "title": "n8n Workflow Templates & Creators Scraper Input",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "searchQuery": {
+      "title": "Search Keyword",
+      "type": "string",
+      "description": "Search n8n workflows by use case or integration (e.g., 'ai agent', 'whatsapp', 'hubspot', 'lead generation', 'rag', 'supabase'). Leave empty for top workflows overall.",
+      "editor": "textfield",
+      "default": "ai agent"
+    },
+    "category": {
+      "title": "Category Filter",
+      "type": "string",
+      "description": "Optional n8n template category filter (e.g., 'AI', 'Sales', 'Marketing', 'Support', 'DevOps').",
+      "editor": "textfield",
+      "default": ""
+    },
+    "onlyPaidTemplates": {
+      "title": "Only Paid / Monetized Templates",
+      "type": "boolean",
+      "description": "Return only paid templates that include a creator purchase URL (high-signal commercial creators).",
+      "default": false
+    },
+    "onlyVerifiedCreators": {
+      "title": "Only Verified Creators / Agencies",
+      "type": "boolean",
+      "description": "Filter for workflows published by verified n8n creators and automation agencies.",
+      "default": false
+    },
+    "maxItems": {
+      "title": "Maximum Templates",
+      "type": "integer",
+      "description": "Maximum number of n8n workflow & creator records to extract.",
+      "default": 50,
+      "minimum": 1,
+      "maximum": 3000
+    }
+  },
+  "required": []
+}
